@@ -1,4 +1,6 @@
-Welcome to the ATAG wiki!
+Welcome to the Authoring Tool Accessibility Guidelines (ATAG) wiki!
+
+ATAG was released over a decade ago and is now being revisited in a new era. Help us expand this wiki about the group.
 
 ## Resources
 * [DRAFT - Selecting and Using Authoring Tools for Web Accessibility - WAI](https://w3c.github.io/wai-selecting-authoring-tools/design-develop/authoring-tools/selecting/)
