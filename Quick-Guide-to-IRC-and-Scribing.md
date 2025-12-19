@@ -55,6 +55,7 @@ Here's the most useful ones:
 - `q?`: to see who is on the queue
 - `rrsagent, please make minutes`: RRSAgent will only generate the minutes file if you ask it to
 - `rrsagent, make logs public`: RRSAgent can sometimes set restrictive permissions by default, for minutes that should be public, use this
+- `rrsagent, bye`: to dismiss RRSAgent
 
 Zakim/RRSAgent can help with tracking actions and decisions as well: 
 - `ACTION: [nickname] to [do something]`: will record an action in the minutes and assign it to the person named 
