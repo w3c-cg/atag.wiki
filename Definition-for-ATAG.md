@@ -1,0 +1,1 @@
+Authoring Tool: Any application(s) that can be used by authors (alone or collaboratively) to create or modify content for use by authors or end users.
