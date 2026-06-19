@@ -19,7 +19,7 @@ ATAG 2.0 Revisions:
 Future ATAG Considerations: 
 * Add an additional criteria for AI-based authoring tools clarifying what the editing interface is and any accessibility implications. This needs to consider both the chat interface, the output, and communication of the process of authoring in an accessible way. 
 * Need a clear definition of authoring tools under the new authoring models, and likely clear definitions of content, authoring, etc. 
-* Proposal (from Miriam): "Guideline A.1.3: (For the authoring tool user interface) Ensure that conversational and generative AI functionality is accessible and that AI content/output can be part of the interface and make the interface change dynamically."
+* Proposal (from Miriam): "Guideline A.1.3: (For the authoring tool user interface) Ensure that conversational and generative AI functionality is accessible and that AI content/output can be part of the interface and make the interface change dynamically" (potentially helpful to reference [Natural Language Interface Accessibility User Requirements](https://www.w3.org/TR/naur/) for conversational UIs).
 
 ### Principle A.2 - Editing-views are perceivable
 
