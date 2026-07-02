@@ -14,7 +14,7 @@ ATAG was released over a decade ago and is now being revisited in a new era. Hel
     * [Guidelines for Stakeholders](https://www.funka.com/en/projekt/we4authors/we4authors-main-activities-and-results/accessibility-guidelines-for-the-cms-community-suppliers-and-public-governments/)
     * [Workshops](https://www.funka.com/en/projekt/we4authors/we4authors-main-activities-and-results/workshops-on-accessible-content-management-systems/workshops/)
 * [ATAG Audits: Worth your while - Thibaud’s blog](https://thib.me/atag-audits-worth-your-while)
+* [artificia11y](https://artificia11y.ds.house/)
 ### Tools
 * [Sa11y](https://sa11y.netlify.app/)
 * [Editoria11y](https://editoria11y.princeton.edu/)
-* [artificia11y](https://artificia11y.ds.house/)
